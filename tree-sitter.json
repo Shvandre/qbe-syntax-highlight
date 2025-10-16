@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "qbe",
+      "camelcase": "Qbe",
+      "title": "QBE",
+      "scope": "source.qbe",
+      "file-types": [
+        "il",
+        "qbe"
+      ],
+      "injection-regex": "^qbe$",
+      "class-name": "TreeSitterQbe"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Syntax highlighting and parsing for the QBE intermediate language",
+    "authors": [
+      {
+        "name": "B4ckSl4sh",
+        "email": "andrei.sh@tonstudio.io"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/Shvandre/tree-sitter-qbe.git"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
